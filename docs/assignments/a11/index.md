@@ -1,7 +1,7 @@
 # A11 – Motor Selection
 
 ## Objective
-
+The objective of this assignment is to successfully size and pick a motor for our load tester design. We are also to decide mounting solutions and perform an fea on the suggested machine.
 
 ## Analyze
 We Chose stepper motor 6627T923. This motor has a maximum rated torque capacity of 467 In-OZ which is approximately 3.3NM. This exceeds our minimum required torque of 2.4 NM. The motor has a fine low rpm control due to its stepper design and spins a maximum of 300 Rpm, well above our 32-rpm required minimum. The Chosen stepper also has a good torque-speed graph that can deliver the required torque well past triple our required speed.
